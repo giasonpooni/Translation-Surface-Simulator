@@ -1,4 +1,4 @@
-# Polygon Dynamics
+# Translation Surface Simulator
 
 **Follow rational trajectories across connected square-tiled surfaces, retaining crossings, topology and stopping conditions.**
 
